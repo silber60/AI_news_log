@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "issue_id": "2026-W48",
+  "stage": "trend",
+  "data": "이번 주는 agent 관련 항목이 여럿 올라왔어요. 모델이 context를 직접 줄이고(2위), 검색 agent가 도구를 직접 만들고(4위), 3D 리깅까지 agent가 맡는 연구가 나왔어요. Clover-35B-A3B-Preview는 diffusion으로 여러 토큰을 동시에 만들어요."
+}

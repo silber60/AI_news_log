@@ -1,0 +1,740 @@
+{
+  "version": 1,
+  "issue_id": "2026-W48",
+  "stage": "notes",
+  "data": [
+    {
+      "rank": 1,
+      "paper_id": "2611.34907",
+      "title_en": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+      "upvotes": 26,
+      "num_comments": 2,
+      "github_stars": 2942,
+      "submitted_on_daily_at": "2026-11-26",
+      "affiliation": "NVIDIA",
+      "hf_url": "https://huggingface.co/papers/2611.34907",
+      "arxiv_url": "https://arxiv.org/abs/2611.34907",
+      "github_url": "https://github.com/NVlabs/LongLive",
+      "project_url": "https://nvlabs.github.io/LongLive/Agentic-LongLive/",
+      "title_ko": "Agentic LongLive: 긴 영상 생성을 위한 비동기 에이전트 메모리",
+      "ai_type": "이미지/비디오 생성",
+      "summary_ko": "실시간으로 이어지는 긴 영상에서 인물, 사물, 장소가 일관되게 나오도록 기억을 관리해 줘요.",
+      "summary_lines_ko": [
+        "별도 GPU의 메모리 에이전트가 프롬프트를 읽고 인물과 장소의 텍스트와 이미지를 기억해요.",
+        "영상 생성을 기다리게 하지 않고, 공개된 프롬프트만 읽어 다음 샷 전에 메모리를 채워요.",
+        "기반 모델 LongLive-2.0 대비 주인공 identity 일관성이 44.9점 올랐어요."
+      ],
+      "use_idea_ko": "시청자 입력에 따라 이어지는 실시간 인터랙티브 스토리 영상 제작에 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "실시간 자기회귀 영상 생성용 에이전트 메모리",
+        "architecture_ko": "별도 GPU의 LLM 메모리 에이전트, attention sink에 메모리 이미지 prefill",
+        "size": "확인 필요",
+        "training_data": "확인 필요",
+        "release": "GitHub",
+        "evidence": []
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/NVlabs/LongLive/HEAD/Agentic-LongLive/assets/project_page.jpg",
+        "width": 576,
+        "height": 324
+      },
+      "commercial": {
+        "verdict": "가능",
+        "code_license": {
+          "spdx_id": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "source_url": "https://github.com/NVlabs/LongLive/blob/main/LICENSE"
+        },
+        "weights_license": null,
+        "evidence": [
+          {
+            "label": "코드 라이선스",
+            "url": "https://github.com/NVlabs/LongLive/blob/main/LICENSE"
+          }
+        ],
+        "reason_ko": "코드는 Apache-2.0이고 가중치 라이선스는 찾지 못했어요."
+      },
+      "poc": {
+        "verdict": "코드만",
+        "has_weights": null,
+        "has_code": true,
+        "has_demo": null,
+        "evidence": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/NVlabs/LongLive"
+          }
+        ],
+        "reason_ko": "코드만 공개했고 가중치는 찾지 못했어요."
+      },
+      "hardware": {
+        "param_count": null,
+        "est_vram_gb": null,
+        "local_run": "확인 필요",
+        "evidence": []
+      },
+      "claude_gpt": {
+        "verdict": "해당 없음",
+        "reason_ko": "여러 GPU에서 돌리는 영상 생성 시스템이라 대화에서 따라 할 부분이 없어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": null
+      }
+    },
+    {
+      "rank": 2,
+      "paper_id": "2611.34147",
+      "title_en": "Letting Models Manage Their Own Context: Where We Stand",
+      "upvotes": 17,
+      "num_comments": 5,
+      "github_stars": 2357,
+      "submitted_on_daily_at": "2026-11-26",
+      "affiliation": "NVIDIA",
+      "hf_url": "https://huggingface.co/papers/2611.34147",
+      "arxiv_url": "https://arxiv.org/abs/2611.34147",
+      "github_url": "https://github.com/nvidia-nemo/labs-OO-Agents",
+      "project_url": "https://nvidia-nemo.github.io/Applied-Research/dev-notes/posts/2026-11-23-model-driven-context-management/",
+      "title_ko": "모델 주도 context 관리: 모델이 직접 compaction 시점을 정해요",
+      "ai_type": "에이전트",
+      "summary_ko": "에이전트가 context API로 직접 대화 기록을 줄여 정확도와 토큰 효율을 높이는 방법이에요.",
+      "summary_lines_ko": [
+        "모델이 context API로 언제 무엇을 compaction할지 직접 정해 context를 관리해요.",
+        "창이 차면 harness가 요약하던 방식 대신 모델이 스스로 context를 편집해요.",
+        "OfficeQA Pro v2의 32K 예산에서 GPT 6.1 점수가 21%에서 56%로 올랐어요."
+      ],
+      "use_idea_ko": "긴 문서 조사 에이전트의 토큰 사용량을 줄이는 데 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "에이전트 context 관리 기법",
+        "architecture_ko": "context API를 갖춘 에이전트 harness, KV cache 편집 활용",
+        "size": "확인 필요",
+        "training_data": "확인 필요",
+        "release": "GitHub",
+        "evidence": []
+      },
+      "image": {
+        "url": "https://cdn-uploads.huggingface.co/production/uploads/685048d3fe3f0cfd510d563d/Kewj-_5RBWglSM7_0bfWC.gif",
+        "width": 576,
+        "height": 204
+      },
+      "commercial": {
+        "verdict": "확인 필요",
+        "code_license": {
+          "spdx_id": null,
+          "name": "Other",
+          "source_url": "https://github.com/NVIDIA-NeMo/labs-OO-Agents/blob/main/LICENSE"
+        },
+        "weights_license": null,
+        "evidence": [
+          {
+            "label": "코드 라이선스",
+            "url": "https://github.com/NVIDIA-NeMo/labs-OO-Agents/blob/main/LICENSE"
+          }
+        ],
+        "reason_ko": "공개된 근거를 찾지 못해 확인이 필요해요."
+      },
+      "poc": {
+        "verdict": "코드만",
+        "has_weights": null,
+        "has_code": true,
+        "has_demo": null,
+        "evidence": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/nvidia-nemo/labs-OO-Agents"
+          }
+        ],
+        "reason_ko": "코드만 공개했고 가중치는 찾지 못했어요."
+      },
+      "hardware": {
+        "param_count": null,
+        "est_vram_gb": null,
+        "local_run": "확인 필요",
+        "evidence": []
+      },
+      "claude_gpt": {
+        "verdict": "기법 적용 가능",
+        "reason_ko": "긴 작업에서 대화 기록을 스스로 요약하는 방식으로 따라 할 수 있어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": "context API와 KV cache 편집은 harness와 추론 엔진 쪽 기능이에요."
+      }
+    },
+    {
+      "rank": 3,
+      "paper_id": "2611.30013",
+      "title_en": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+      "upvotes": 62,
+      "num_comments": 3,
+      "github_stars": 1439,
+      "submitted_on_daily_at": "2026-11-24",
+      "affiliation": "Peking University",
+      "hf_url": "https://huggingface.co/papers/2611.30013",
+      "arxiv_url": "https://arxiv.org/abs/2611.30013",
+      "github_url": "https://github.com/OpenDCAI/GameFactory-3A",
+      "project_url": null,
+      "title_ko": "3AGameFactory-Motion: 에이전트 기반 3D 리깅과 복잡한 동작 생성",
+      "ai_type": "에이전트",
+      "summary_ko": "3D 모델에 지시문을 주면 에이전트가 뼈대를 만들고 동작까지 입히게 해 주는 프레임워크예요.",
+      "summary_lines_ko": [
+        "에이전트가 뼈대와 동작을 짧은 프로그램으로 쓰고, 실행기가 리깅과 동작을 처리해요.",
+        "동작 전용 모델이나 영상 생성 방식과 달리 에이전트가 파라미터 프로그램을 직접 써요.",
+        "짧은 파라미터 제어로 생성 비용을 줄이고 리깅 안정성과 동작 제어 정확도를 높였어요."
+      ],
+      "use_idea_ko": "게임 속 다양한 3D 캐릭터에 지시문으로 동작을 입히는 데 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "에이전트 기반 3D 리깅 및 동작 생성 프레임워크",
+        "architecture_ko": "LLM 에이전트가 파라미터 프로그램을 쓰고 deterministic executor가 실행하는 구조",
+        "size": "확인 필요",
+        "training_data": "확인 필요",
+        "release": "GitHub",
+        "evidence": []
+      },
+      "image": {
+        "url": "https://arxiv.org/html/2611.30013v1/bench_assets.png",
+        "width": 576,
+        "height": 169
+      },
+      "commercial": {
+        "verdict": "가능",
+        "code_license": {
+          "spdx_id": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "source_url": "https://github.com/OpenDCAI/GameFactory-3A/blob/main/LICENSE"
+        },
+        "weights_license": null,
+        "evidence": [
+          {
+            "label": "코드 라이선스",
+            "url": "https://github.com/OpenDCAI/GameFactory-3A/blob/main/LICENSE"
+          }
+        ],
+        "reason_ko": "코드는 Apache-2.0이고 가중치 라이선스는 찾지 못했어요."
+      },
+      "poc": {
+        "verdict": "코드만",
+        "has_weights": null,
+        "has_code": true,
+        "has_demo": null,
+        "evidence": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/OpenDCAI/GameFactory-3A"
+          }
+        ],
+        "reason_ko": "코드만 공개했고 가중치는 찾지 못했어요."
+      },
+      "hardware": {
+        "param_count": null,
+        "est_vram_gb": null,
+        "local_run": "확인 필요",
+        "evidence": []
+      },
+      "claude_gpt": {
+        "verdict": "기법 적용 가능",
+        "reason_ko": "LLM이 짧은 프로그램을 쓰고 실행기가 처리하는 흐름을 따라 해 볼 수 있어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": "3D 리깅과 kinematic 실행기가 필요해서 대화 도구로 묶기 어려워요."
+      }
+    },
+    {
+      "rank": 4,
+      "paper_id": "2611.31198",
+      "title_en": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+      "upvotes": 15,
+      "num_comments": 3,
+      "github_stars": 724,
+      "submitted_on_daily_at": "2026-11-24",
+      "affiliation": "UCLA NLP",
+      "hf_url": "https://huggingface.co/papers/2611.31198",
+      "arxiv_url": "https://arxiv.org/abs/2611.31198",
+      "github_url": "https://github.com/uclanlp/OpenVLHarness",
+      "project_url": "https://threesr.github.io/toolsmith/",
+      "title_ko": "ToolSmith: 멀티모달 검색 에이전트의 도구 자동 생성",
+      "ai_type": "에이전트",
+      "summary_ko": "검색 에이전트가 필요한 도구를 직접 만들어 다음 작업에서 다시 쓰게 해 주는 프레임워크예요.",
+      "summary_lines_ko": [
+        "멀티모달 검색 에이전트가 기본 도구를 조합해 새 도구를 만들고 재사용하게 해요.",
+        "사람이 만든 고정 도구 목록 대신, 작은 기본 도구 위에 모듈을 계속 만들어 쌓아요.",
+        "기본 도구만 쓸 때보다 여러 규모의 에이전트에서 꾸준히 좋아졌고, 큰 backbone일수록 이득이 컸어요."
+      ],
+      "use_idea_ko": "이미지와 웹 검색이 필요한 질문에 답하는 에이전트에 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "멀티모달 검색 에이전트용 도구 생성 프레임워크",
+        "architecture_ko": "기본 도구 라이브러리 위에 생성 모듈을 쌓고 재사용하는 구조",
+        "size": "확인 필요",
+        "training_data": "확인 필요",
+        "release": "GitHub",
+        "evidence": []
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/uclanlp/OpenVLHarness/HEAD/assets/teaser.png",
+        "width": 576,
+        "height": 210
+      },
+      "commercial": {
+        "verdict": "가능",
+        "code_license": {
+          "spdx_id": "MIT",
+          "name": "MIT License",
+          "source_url": "https://github.com/uclanlp/OpenVLHarness/blob/main/LICENSE"
+        },
+        "weights_license": null,
+        "evidence": [
+          {
+            "label": "코드 라이선스",
+            "url": "https://github.com/uclanlp/OpenVLHarness/blob/main/LICENSE"
+          }
+        ],
+        "reason_ko": "코드는 MIT이고 가중치 라이선스는 찾지 못했어요."
+      },
+      "poc": {
+        "verdict": "코드만",
+        "has_weights": null,
+        "has_code": true,
+        "has_demo": null,
+        "evidence": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/uclanlp/OpenVLHarness"
+          }
+        ],
+        "reason_ko": "코드만 공개했고 가중치는 찾지 못했어요."
+      },
+      "hardware": {
+        "param_count": null,
+        "est_vram_gb": null,
+        "local_run": "확인 필요",
+        "evidence": []
+      },
+      "claude_gpt": {
+        "verdict": "기법 적용 가능",
+        "reason_ko": "부족한 도구를 기존 도구로 조합해 재사용하는 흐름을 따라 할 수 있어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": "초록은 도구 생성 프레임워크 자체를 다뤄서 묶어 둘 지시문이 불분명해요."
+      }
+    },
+    {
+      "rank": 5,
+      "paper_id": "2611.24636",
+      "title_en": "Clover-35B-A3B-Preview Technical Report",
+      "upvotes": 46,
+      "num_comments": 4,
+      "github_stars": 170,
+      "submitted_on_daily_at": "2026-11-23",
+      "affiliation": "Diffuspace",
+      "hf_url": "https://huggingface.co/papers/2611.24636",
+      "arxiv_url": "https://arxiv.org/abs/2611.24636",
+      "github_url": "https://github.com/DiffuSpace/Clover-35B-A3B-Preview",
+      "project_url": "https://diffuspace.ai/blog/clover-35b/",
+      "title_ko": "Clover-35B-A3B-Preview: MoE diffusion 언어 모델",
+      "ai_type": "LLM",
+      "summary_ko": "한 블록씩 여러 토큰을 동시에 만들어 빠르게 답하는 diffusion 언어 모델이에요.",
+      "summary_lines_ko": [
+        "35B 파라미터 중 3B만 쓰는 MoE diffusion 언어 모델로 thinking 모드 답변을 만들어요.",
+        "Gated Delta Networks를 block diffusion에 맞춰 과거 맥락을 memory로 읽어요.",
+        "SWE-bench Verified에서 73.6점을 기록했어요."
+      ],
+      "use_idea_ko": "코딩 에이전트가 저장소 버그를 고치는 작업에 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "MoE diffusion 언어 모델",
+        "architecture_ko": "Gated Delta Networks 결합 block diffusion MoE",
+        "size": "확인 필요",
+        "training_data": "확인 필요",
+        "release": "GitHub",
+        "evidence": []
+      },
+      "image": null,
+      "commercial": {
+        "verdict": "확인 필요",
+        "code_license": {
+          "spdx_id": null,
+          "name": null,
+          "source_url": null
+        },
+        "weights_license": null,
+        "evidence": [],
+        "reason_ko": "공개된 근거를 찾지 못해 확인이 필요해요."
+      },
+      "poc": {
+        "verdict": "코드만",
+        "has_weights": null,
+        "has_code": true,
+        "has_demo": null,
+        "evidence": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/DiffuSpace/Clover-35B-A3B-Preview"
+          }
+        ],
+        "reason_ko": "코드만 공개했고 가중치는 찾지 못했어요."
+      },
+      "hardware": {
+        "param_count": null,
+        "est_vram_gb": null,
+        "local_run": "확인 필요",
+        "evidence": []
+      },
+      "claude_gpt": {
+        "verdict": "해당 없음",
+        "reason_ko": "별개의 diffusion 언어 모델이라 대화에서 따라 할 방법이 없어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": "직접 호스팅하는 모델 가중치라 묶어 둘 지시문이 없어요."
+      }
+    },
+    {
+      "rank": 6,
+      "paper_id": "2611.25773",
+      "title_en": "Duopra: From Full-Duplex Conversation to Full-Duplex Agency",
+      "upvotes": 16,
+      "num_comments": 2,
+      "github_stars": 169,
+      "submitted_on_daily_at": "2026-11-23",
+      "affiliation": null,
+      "hf_url": "https://huggingface.co/papers/2611.25773",
+      "arxiv_url": "https://arxiv.org/abs/2611.25773",
+      "github_url": "https://github.com/cyChen2003/duopra",
+      "project_url": "https://cychen2003.github.io/duopra/",
+      "title_ko": "Duopra: 말하면서 도구까지 부르는 full-duplex 모델",
+      "ai_type": "에이전트",
+      "summary_ko": "사용자와 동시에 말하고 들으면서 도구 호출까지 직접 처리하는 음성 대화 모델이에요.",
+      "summary_lines_ko": [
+        "full-duplex 대화 중에 도구를 부르고 사용자 수정에 맞춰 요청을 고쳐요.",
+        "백엔드를 도구로 다루고, 직접 호출과 위임이 같은 action interface를 쓰게 했어요.",
+        "같은 백엔드에서 FDB v3 Pass@1이 4.7%에서 44.7%로 올랐어요."
+      ],
+      "use_idea_ko": "통화하듯 말하며 예약이나 조회 같은 작업을 시키는 데 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "full-duplex 음성 에이전트 모델",
+        "architecture_ko": "thinker와 talker 구조, 백엔드를 도구로 호출, protocol SFT와 RL 3단계 학습",
+        "size": "9.4B 파라미터",
+        "training_data": "확인 필요",
+        "release": "가중치(승인 필요) · GitHub",
+        "evidence": [
+          {
+            "label": "HF 모델",
+            "url": "https://huggingface.co/Chechen123/Duopra"
+          }
+        ]
+      },
+      "image": {
+        "url": "https://cdn-uploads.huggingface.co/production/uploads/6a229ac6bf0e800fea93b710/1Vr4WiRe7msJQg8N2Ve7R.png",
+        "width": 576,
+        "height": 437
+      },
+      "commercial": {
+        "verdict": "확인 필요",
+        "code_license": {
+          "spdx_id": null,
+          "name": null,
+          "source_url": null
+        },
+        "weights_license": {
+          "spdx_id": "mit",
+          "name": null,
+          "source_url": "https://huggingface.co/Chechen123/Duopra"
+        },
+        "evidence": [
+          {
+            "label": "가중치 라이선스",
+            "url": "https://huggingface.co/Chechen123/Duopra"
+          }
+        ],
+        "reason_ko": "공개된 근거를 찾지 못해 확인이 필요해요."
+      },
+      "poc": {
+        "verdict": "바로 가능",
+        "has_weights": true,
+        "has_code": true,
+        "has_demo": null,
+        "evidence": [
+          {
+            "label": "HF 모델 (승인 필요)",
+            "url": "https://huggingface.co/Chechen123/Duopra"
+          }
+        ],
+        "reason_ko": "가중치와 코드를 공개했어요."
+      },
+      "hardware": {
+        "param_count": 9371820434,
+        "est_vram_gb": 22.5,
+        "local_run": "가능",
+        "evidence": [
+          {
+            "label": "HF 모델",
+            "url": "https://huggingface.co/Chechen123/Duopra"
+          }
+        ]
+      },
+      "claude_gpt": {
+        "verdict": "해당 없음",
+        "reason_ko": "실시간 음성을 직접 다루는 별도 모델이라 대화에서 따라 할 부분이 없어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": "학습 방법과 가중치가 핵심이라 지시문으로 묶어 둘 것이 없어요."
+      }
+    },
+    {
+      "rank": 7,
+      "paper_id": "2611.34923",
+      "title_en": "Mixture-of-Loops Transformer",
+      "upvotes": 83,
+      "num_comments": 2,
+      "github_stars": 131,
+      "submitted_on_daily_at": "2026-11-26",
+      "affiliation": "ByteDance Seed",
+      "hf_url": "https://huggingface.co/papers/2611.34923",
+      "arxiv_url": "https://arxiv.org/abs/2611.34923",
+      "github_url": "https://github.com/hustvl/MoLT",
+      "project_url": "https://github.com/hustvl/MoLT",
+      "title_ko": "MoLT: 루프 간 KV 메모리를 재사용하는 Transformer",
+      "ai_type": "LLM",
+      "summary_ko": "같은 층을 반복해 쓰는 Transformer에서 KV 메모리를 재사용해 학습과 추론 효율을 높인 방법이에요.",
+      "summary_lines_ko": [
+        "반복 Transformer가 루프와 층 사이에서 key와 value를 메모리로 골라 다시 쓰게 해요.",
+        "루프 사이에 residual 대신 KV 메모리를 넘겨, 같은 위치의 루프 간 의존을 없앴어요.",
+        "400B 토큰 pretraining에서 700M 모델의 token efficiency가 OLMo3보다 1.7배 높았어요."
+      ],
+      "use_idea_ko": "같은 성능의 언어 모델을 더 적은 학습 토큰으로 만드는 데 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "Looped Transformer 언어 모델 구조",
+        "architecture_ko": "Mixture-of-Loops Attention 기반 U자형 Looped Transformer",
+        "size": "확인 필요",
+        "training_data": "확인 필요",
+        "release": "GitHub",
+        "evidence": []
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/hustvl/MoLT/HEAD/assets/molt_intro_results.png",
+        "width": 576,
+        "height": 350
+      },
+      "commercial": {
+        "verdict": "확인 필요",
+        "code_license": {
+          "spdx_id": null,
+          "name": null,
+          "source_url": null
+        },
+        "weights_license": null,
+        "evidence": [],
+        "reason_ko": "공개된 근거를 찾지 못해 확인이 필요해요."
+      },
+      "poc": {
+        "verdict": "코드만",
+        "has_weights": null,
+        "has_code": true,
+        "has_demo": null,
+        "evidence": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/hustvl/MoLT"
+          }
+        ],
+        "reason_ko": "코드만 공개했고 가중치는 찾지 못했어요."
+      },
+      "hardware": {
+        "param_count": null,
+        "est_vram_gb": null,
+        "local_run": "확인 필요",
+        "evidence": []
+      },
+      "claude_gpt": {
+        "verdict": "해당 없음",
+        "reason_ko": "모델 구조와 학습 방법이라 대화에서 따라 할 것이 없어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": "새 architecture와 학습 방법이라 묶어 둘 지시문이 없어요."
+      }
+    },
+    {
+      "rank": 8,
+      "paper_id": "2611.34232",
+      "title_en": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "upvotes": 116,
+      "num_comments": 4,
+      "github_stars": 114,
+      "submitted_on_daily_at": "2026-11-27",
+      "affiliation": "Touchstone AI",
+      "hf_url": "https://huggingface.co/papers/2611.34232",
+      "arxiv_url": "https://arxiv.org/abs/2611.34232",
+      "github_url": "https://github.com/OS-Copilot/OS-Omni",
+      "project_url": "https://os-copilot.github.io/OS-Omni-Home/",
+      "title_ko": "OS-Omni: 6개 플랫폼 장기 작업 에이전트 벤치마크",
+      "ai_type": "에이전트",
+      "summary_ko": "Windows, macOS, iOS, Android 등에서 컴퓨터 조작 에이전트를 긴 작업으로 평가하는 benchmark예요.",
+      "summary_lines_ko": [
+        "6개 운영체제와 Web에서 컴퓨터 조작 에이전트가 긴 작업을 끝내는지 평가해요.",
+        "기존 benchmark와 달리 데스크톱과 Android 폰을 오가는 cross-platform 작업을 넣었어요.",
+        "가장 높은 Claude Opus 5.5의 평균 성공률이 68.5%로 사람보다 8.8점 낮았어요."
+      ],
+      "use_idea_ko": "여러 기기를 오가는 업무 자동화 에이전트를 평가하는 데 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "컴퓨터 조작 에이전트 benchmark",
+        "architecture_ko": "플랫폼별 adapter, trajectory logging, 최종 상태 evaluator 결합 실행 환경",
+        "size": "확인 필요",
+        "training_data": "확인 필요",
+        "release": "GitHub · 데모",
+        "evidence": [
+          {
+            "label": "HF 데모",
+            "url": "https://huggingface.co/spaces/VIDraft/AI-Model-Market"
+          }
+        ]
+      },
+      "image": {
+        "url": "https://arxiv.org/html/2611.34232v1/Figure_2.png",
+        "width": 576,
+        "height": 331
+      },
+      "commercial": {
+        "verdict": "가능",
+        "code_license": {
+          "spdx_id": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "source_url": "https://github.com/OS-Copilot/OS-Omni/blob/main/LICENSE"
+        },
+        "weights_license": null,
+        "evidence": [
+          {
+            "label": "코드 라이선스",
+            "url": "https://github.com/OS-Copilot/OS-Omni/blob/main/LICENSE"
+          }
+        ],
+        "reason_ko": "코드는 Apache-2.0이고 가중치 라이선스는 찾지 못했어요."
+      },
+      "poc": {
+        "verdict": "바로 가능",
+        "has_weights": null,
+        "has_code": true,
+        "has_demo": true,
+        "evidence": [
+          {
+            "label": "HF 데모",
+            "url": "https://huggingface.co/spaces/VIDraft/AI-Model-Market"
+          }
+        ],
+        "reason_ko": "코드와 데모를 공개했고 가중치는 찾지 못했어요."
+      },
+      "hardware": {
+        "param_count": null,
+        "est_vram_gb": null,
+        "local_run": "확인 필요",
+        "evidence": []
+      },
+      "claude_gpt": {
+        "verdict": "해당 없음",
+        "reason_ko": "에이전트를 평가하는 benchmark라서 대화에서 따라 할 방법이 없어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": "지시문으로 묶어 둘 방법이 아니라 평가 환경이에요."
+      }
+    },
+    {
+      "rank": 9,
+      "paper_id": "2611.34929",
+      "title_en": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+      "upvotes": 22,
+      "num_comments": 4,
+      "github_stars": 100,
+      "submitted_on_daily_at": "2026-11-26",
+      "affiliation": null,
+      "hf_url": "https://huggingface.co/papers/2611.34929",
+      "arxiv_url": "https://arxiv.org/abs/2611.34929",
+      "github_url": "https://github.com/White-YC/pixelmatte",
+      "project_url": "https://white-yc.github.io/pixelmatte/",
+      "title_ko": "PixelMatte: pixel-space diffusion transformer로 정밀한 이미지 matting",
+      "ai_type": "비전",
+      "summary_ko": "이미지와 trimap을 넣으면 머리카락 같은 경계까지 세밀한 alpha matte를 만들어 주는 방법이에요.",
+      "summary_lines_ko": [
+        "입력 이미지와 trimap으로 한 번의 forward pass만에 alpha matte를 예측해요.",
+        "latent 대신 pixel-space diffusion transformer를 가져와 별도 condition…",
+        "P3M-500-NP와 AM-2K에서 RenderMatte보다 SAD와 gradient 오차를 24-44% 줄였어요."
+      ],
+      "use_idea_ko": "인물 사진에서 머리카락 경계까지 깔끔하게 배경을 떼는 데 쓸 수 있어요.",
+      "model_info": {
+        "kind_ko": "pixel-space diffusion 이미지…",
+        "architecture_ko": "pixel-space diffusion transformer, LayerShift와 High-Pass…",
+        "size": "확인 필요",
+        "training_data": "확인 필요",
+        "release": "가중치 · GitHub · 데모",
+        "evidence": [
+          {
+            "label": "HF 모델",
+            "url": "https://huggingface.co/WhiteYC/PixelMatte"
+          },
+          {
+            "label": "HF 데모",
+            "url": "https://huggingface.co/spaces/WhiteYC/PixelMatte"
+          }
+        ]
+      },
+      "image": {
+        "url": "https://arxiv.org/html/2611.34929v1/fig_method.png",
+        "width": 576,
+        "height": 248
+      },
+      "commercial": {
+        "verdict": "가능",
+        "code_license": {
+          "spdx_id": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "source_url": "https://github.com/White-YC/pixelmatte/blob/main/LICENSE"
+        },
+        "weights_license": {
+          "spdx_id": "apache-2.0",
+          "name": null,
+          "source_url": "https://huggingface.co/WhiteYC/PixelMatte"
+        },
+        "evidence": [
+          {
+            "label": "가중치 라이선스",
+            "url": "https://huggingface.co/WhiteYC/PixelMatte"
+          },
+          {
+            "label": "코드 라이선스",
+            "url": "https://github.com/White-YC/pixelmatte/blob/main/LICENSE"
+          }
+        ],
+        "reason_ko": "코드와 가중치 모두 Apache-2.0이 붙어 있어요."
+      },
+      "poc": {
+        "verdict": "바로 가능",
+        "has_weights": true,
+        "has_code": true,
+        "has_demo": true,
+        "evidence": [
+          {
+            "label": "HF 데모",
+            "url": "https://huggingface.co/spaces/WhiteYC/PixelMatte"
+          }
+        ],
+        "reason_ko": "가중치, 코드, 데모를 모두 공개했어요."
+      },
+      "hardware": {
+        "param_count": null,
+        "est_vram_gb": null,
+        "local_run": "확인 필요",
+        "evidence": []
+      },
+      "claude_gpt": {
+        "verdict": "해당 없음",
+        "reason_ko": "이미지 matting 모델이라 대화에서 따라 할 만한 부분이 없어요."
+      },
+      "skill_gpt": {
+        "fit": "해당 없음",
+        "reason_ko": null
+      }
+    }
+  ]
+}

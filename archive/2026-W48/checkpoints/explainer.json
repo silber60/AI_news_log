@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "issue_id": "2026-W48",
+  "stage": "explainer",
+  "data": {
+    "topic": "Attention sink: 기억을 미리 채워 두는 고정 자리",
+    "body_ko": "영상을 이어서 만드는 모델은 길어질수록 앞에 나온 인물과 장소를 놓치기 쉬워요. attention sink는 attention이 계속 참고하는 자리예요. Agentic LongLive에서는 별도 GPU의 메모리 에이전트가 프롬프트를 읽고 인물과 장소의 텍스트와 이미지를 기억해요. 그 메모리 이미지를 이 자리에 미리 채워 두기 때문에, 영상 생성은 기다리지 않고 다음 샷에 들어가요.",
+    "related_ranks": [
+      1
+    ],
+    "point_ko": "긴 영상에서도 인물과 장소를 계속 기억하게 해 줘요.",
+    "example_ko": "연속극 촬영장 벽에 주인공 사진과 장소 메모를 붙여 두는 것과 같아요. 촬영이 길어져도 스태프가 늘 그 벽을 보고 모습을 맞춰요.",
+    "image": {
+      "url": "https://raw.githubusercontent.com/NVlabs/LongLive/HEAD/Agentic-LongLive/assets/project_page.jpg",
+      "width": 576,
+      "height": 324
+    }
+  }
+}

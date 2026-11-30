@@ -1,0 +1,346 @@
+{
+  "issue_id": "2026-W48",
+  "count": 9,
+  "items": [
+    {
+      "rank": 1,
+      "paper_id": "2611.34907",
+      "upvotes": 26,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-11-26T00:00:00+00:00",
+      "github_stars": 2942,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.34907",
+          "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+          "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot before generating it, and regenerate failed shots, which a live stream does not allow. We present Agentic LongLive, an asynchronous agentic memory for long video generation. A memory agent on separate GPUs reads only the prompts revealed so far, never the generated video, and keeps a text state and evolving images for every person, object, and scene. From this entity memory it composes a global image and a per-shot memory image, which an auxiliary GPU prefills into the generator's attention sink before the next shot starts, and writes entity cards for the prompts that name them, so the video never waits for memory and video errors are not written back. A small language model, trained with reinforcement learning and an image reward calibrated using downstream video outcomes, decides what to remember before the next prompt is known. On LongStory-Online, a new benchmark of 25 stories (857 shots) revealed one shot at a time, Agentic LongLive improves persistent-state accuracy of LongLive-2.0, its base generator, by 26.3 points, protagonist identity by 44.9, and revisited-place consistency by 40.4, at about 1% extra generation time on H100. The full system streams faster than real time on one 8xB200 node with the generator in BF16 (34.3 FPS), keeps image quality stable over 14-minute stories, and improves identity on two MiniMax-H3 generators, one of which, LongLive-H3, also runs in real time with it. To our knowledge, it is the first real-time video generator with text and image memory kept by an LLM agent.",
+          "upvotes": 26,
+          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+          "githubRepo": "https://github.com/NVlabs/LongLive",
+          "githubStars": 2942,
+          "projectPage": "https://nvlabs.github.io/LongLive/Agentic-LongLive/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/656db3f53dc1d277e5a64410/I2AnokJ54MPCbV7m7V2Jr.mp4"
+          ]
+        },
+        "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+        "numComments": 2,
+        "organization": {
+          "name": "nvidia",
+          "fullname": "NVIDIA"
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "paper_id": "2611.34147",
+      "upvotes": 17,
+      "numComments": 5,
+      "submittedOnDailyAt": "2026-11-26T00:00:00+00:00",
+      "github_stars": 2357,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.34147",
+          "title": "Letting Models Manage Their Own Context: Where We Stand",
+          "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API. We gave models control over their own context in \\nooa, NVIDIA's open source agent harness, and compared the two strategies on document research and machine learning engineering across context budgets from 8K to 512K tokens. Models that use the context API effectively reach higher accuracy, often with fewer input tokens, especially at tight budgets: GPT 6.1 nearly triples its score at a 32K budget on OfficeQA Pro v2 (21\\%~rightarrow~56\\%), and Kimi gains with up to 41\\% fewer input tokens. Models differ widely, however, in how often they use the API, how aggressively they compact, and when they start compacting, and prompt changes shift that timing. Finally, we show that inference engines can make model-driven edits cheaper: by reusing the KV cache of the unchanged suffix after an edit, we cut prefill compute by up to 15\\% per request with no measurable change in accuracy. Together, these results point to a new co-design frontier: models trained to manage their own context, served by inference engines that support KV cache editing.",
+          "upvotes": 17,
+          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+          "ai_summary": "Model-driven context management through a context API improves accuracy and token efficiency over harness-triggered compaction, while reusing KV caches after edits reduces prefill compute.",
+          "ai_keywords": [
+            "model-driven context management",
+            "context API",
+            "agent harness",
+            "context compaction",
+            "context budgets",
+            "context window",
+            "KV cache",
+            "KV cache editing",
+            "prefill compute",
+            "inference engines",
+            "unchanged suffix",
+            "compaction timing"
+          ],
+          "githubRepo": "https://github.com/nvidia-nemo/labs-OO-Agents",
+          "githubStars": 2357,
+          "projectPage": "https://nvidia-nemo.github.io/Applied-Research/dev-notes/posts/2026-11-23-model-driven-context-management/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/685048d3fe3f0cfd510d563d/Kewj-_5RBWglSM7_0bfWC.gif"
+          ]
+        },
+        "title": "Letting Models Manage Their Own Context: Where We Stand",
+        "numComments": 5,
+        "organization": {
+          "name": "nvidia",
+          "fullname": "NVIDIA"
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "paper_id": "2611.30013",
+      "upvotes": 62,
+      "numComments": 3,
+      "submittedOnDailyAt": "2026-11-24T00:00:00+00:00",
+      "github_stars": 1439,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.30013",
+          "title": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+          "summary": "Animating arbitrary 3D assets from instructions requires both structural inference and motion control, yet existing motion benchmarks mostly cover conventional human or animal skeletons with simple instructions. We introduce DivDynBench, which evaluates rigging and motion generation across six morphology categories, with instructions requiring multi-phase part coordination and explicit timing, angle, repetition, and trajectory constraints. With large language models, we systematically compare three common paradigms: specialized motion generation, video generation followed by motion recovery, and direct agent-driven generation. We analyze their control capabilities, cross-morphology adaptability, and generation costs. Guided by this comparison, we propose an Agentic Motion Framework in which an agent writes compact parametric skeleton and motion programs, and a deterministic executor performs rigging, kinematic solving, and geometric correction. Compact parameter control reduces generation overhead and improves rigging reliability and motion-control accuracy, providing practical guidance for deploying complex 3D motion generation.",
+          "upvotes": 62,
+          "publishedAt": "2026-11-23T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
+          "ai_summary": "A new benchmark evaluates rigging and motion generation across six 3D morphology categories, compares specialized, video-based, and agent-driven paradigms, and proposes an agentic framework that writes compact parametric skeleton and motion programs executed deterministically for reliable control.",
+          "ai_keywords": [
+            "large language models",
+            "motion generation",
+            "rigging",
+            "motion recovery",
+            "agent-driven generation",
+            "Agentic Motion Framework",
+            "parametric skeleton programs",
+            "motion programs",
+            "deterministic executor",
+            "kinematic solving",
+            "geometric correction",
+            "cross-morphology adaptability",
+            "multi-phase part coordination",
+            "trajectory constraints",
+            "3D motion generation"
+          ],
+          "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
+          "githubStars": 1439,
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/6671214c92412fd4640714eb/UwlSJiQqAIKlWfqDCU9LL.mp4"
+          ]
+        },
+        "title": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+        "numComments": 3,
+        "organization": {
+          "name": "PekingUniversity",
+          "fullname": "Peking University"
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "paper_id": "2611.31198",
+      "upvotes": 15,
+      "numComments": 3,
+      "submittedOnDailyAt": "2026-11-24T00:00:00+00:00",
+      "github_stars": 724,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.31198",
+          "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+          "summary": "Recent multimodal search agents use reasoning, vision, and live web search across many turns to answer questions beyond parametric knowledge by orchestrating a small library of hand-crafted search and visual tools. However, the library is laborious to create and maintain, and frozen when new query types, evidence formats, and failure modes are encountered in the wild. Human practitioners, by contrast, cope with insufficient tools by fashioning new ones from familiar parts and reusing them across tasks. Inspired by this, we propose ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library. We evaluate ToolSmith on three in-domain multimodal search benchmarks and ten out-of-domain benchmarks under a VLM-as-a-Judge protocol. ToolSmith consistently improves over the base library across deployed agents of varying scales, with larger backbones reaping greater gains, demonstrating the scalability of the approach. Our code and data are available at https://threesr.github.io/toolsmith/.",
+          "upvotes": 15,
+          "publishedAt": "2026-11-23T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
+          "githubRepo": "https://github.com/uclanlp/OpenVLHarness",
+          "githubStars": 724,
+          "projectPage": "https://threesr.github.io/toolsmith/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/654e024de113b04ba5c71e2f/ah-ShYaq0QVPUkEyNhp2U.mp4"
+          ]
+        },
+        "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+        "numComments": 3,
+        "organization": {
+          "name": "uclanlp",
+          "fullname": "UCLA NLP"
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "paper_id": "2611.24636",
+      "upvotes": 46,
+      "numComments": 4,
+      "submittedOnDailyAt": "2026-11-23T00:00:00+00:00",
+      "github_stars": 170,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.24636",
+          "title": "Clover-35B-A3B-Preview Technical Report",
+          "summary": "We introduce Clover-35B-A3B-Preview (Clover), a mixture-of-experts diffusion language model with 35 billion total parameters and 3 billion activated parameters, supporting thinking-mode generation. Clover adapts Gated Delta Networks to block diffusion by combining recurrent memory of previously generated context with bidirectional softmax attention inside the current block. Historical memory readout competes with current-block tokens in a shared softmax, with learnable block-size calibration and a separate, zero-initialized right-context convolution branch. Clover leads the seven evaluated agent metrics, including 73.6 on SWE-bench Verified and 51.7 on Terminal-Bench 2.1. On internal agent workloads, it reaches a reported generation speed of 680 tokens/s using one NVIDIA GB300 GPU at BF16 precision and batch size one. We organize the evaluation around model quality, drafting and verification costs, and deployment under constrained memory. We also describe a decision-model variant that generates answers to related questions in one denoising pass. On an internal set of 500 groups, joint prediction raises question accuracy from 90.37% to 93.88% and all-correct group accuracy from 65.4% to 77.0%.",
+          "upvotes": 46,
+          "publishedAt": "2026-11-18T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
+          "githubRepo": "https://github.com/DiffuSpace/Clover-35B-A3B-Preview",
+          "githubStars": 170,
+          "projectPage": "https://diffuspace.ai/blog/clover-35b/"
+        },
+        "title": "Clover-35B-A3B-Preview Technical Report",
+        "numComments": 4,
+        "organization": {
+          "name": "Diffuspace",
+          "fullname": "Diffuspace"
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "paper_id": "2611.25773",
+      "upvotes": 16,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-11-23T00:00:00+00:00",
+      "github_stars": 169,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.25773",
+          "title": "Duopra: From Full-Duplex Conversation to Full-Duplex Agency",
+          "summary": "Full-duplex interaction models exhibit strong conversational agency, enabling natural, low-latency turn-taking, backchannels, and interruptions. However, completing tasks further requires task agency: timely tool invocation and argument revision following user corrections. Frontend-backend agents separate initiation from execution: the frontend decides whether and what to request, while the backend determines how. Execution can be offloaded, but unsent requests cannot be executed, and incomplete ones can misdirect the backend. On Full-Duplex-Bench v3 (FDB v3), most failures of Realtime-Venus-Audio + Harness in our streaming pipeline occur before a domain tool executes. We introduce Duopra, a full-duplex interaction model that learns task execution alongside conversational control. Duopra treats the backend as a tool, accepting a self-contained natural-language request. Direct calls and backend delegation share an action interface and requirements for faithful initiation and correct execution. Its three-stage training combines protocol SFT, full-duplex RL rewarding timely and complete execution, and projector-only repair of talker conditioning after thinker updates. With the same backend, Pass@1 rises from 4.7% to 44.7%; Duopra achieves 47.7% calling tools directly (26.0% after SFT) and 49.3% with a DeepSeek backend. It improves three FDB v1.0 takeover rates over the base model. These results show that task agency can coexist with key conversational agency.",
+          "upvotes": 16,
+          "publishedAt": "2026-11-19T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
+          "githubRepo": "https://github.com/cyChen2003/duopra",
+          "githubStars": 169,
+          "projectPage": "https://cychen2003.github.io/duopra/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/6a229ac6bf0e800fea93b710/1Vr4WiRe7msJQg8N2Ve7R.png",
+            "https://cdn-uploads.huggingface.co/production/uploads/6a229ac6bf0e800fea93b710/KSxVWhreRugAbH2-BHa_P.png",
+            "https://cdn-uploads.huggingface.co/production/uploads/6a229ac6bf0e800fea93b710/bikv-Obj2gyS7Za18cufC.mp4"
+          ]
+        },
+        "title": "Duopra: From Full-Duplex Conversation to Full-Duplex Agency",
+        "numComments": 2
+      }
+    },
+    {
+      "rank": 7,
+      "paper_id": "2611.34923",
+      "upvotes": 83,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-11-26T00:00:00+00:00",
+      "github_stars": 131,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.34923",
+          "title": "Mixture-of-Loops Transformer",
+          "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops. Under loop residual, MoLT-R retains the residual stream and reads local KV across loops for expressivity. Under loop KV, MoLT-KV instead restarts from embeddings and reads current-loop local KV with preceding-loop memory KV at earlier positions for efficiency. MoLT-KV eliminates same-position cross-loop dependence and, paired with loop forcing for parallel training, unlocks single-traversal Mixture-of-Loops (MoL) decoding beyond the training loop horizon. To balance efficiency and quality, we introduce U-shaped MoLT (U-MoLT), which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions. In 400B-token pretraining, U-MoLT outperforms OLMo3 across 700M/1.5B dense and 3B MoE models, achieving 1.7x validation cross-entropy (CE) token efficiency at 700M while improving 3B MoE 10-domain perplexity by 0.75 and 10-task accuracy by 2.1 percentage points. In 100B-token continued pretraining of Qwen3.5-0.8B-Base, our U-MoLT adaptation lowers CE on all 11 domains over the matched baseline with 1.4x mean token efficiency. At inference, U-MoLT with MoL-Hybrid-2 matches non-looped OLMo3 latency at 996.6 vs. 1,000.6 ms on S-size (~113M) models. Code is available at https://github.com/hustvl/MoLT",
+          "upvotes": 83,
+          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+          "ai_summary": "A Mixture-of-Loops Transformer reuses key-value memory across loops and depths, and its U-shaped variant improves pretraining efficiency and inference latency.",
+          "ai_keywords": [
+            "Looped Transformers",
+            "Mixture-of-Loops Transformer (MoLT)",
+            "Mixture-of-Loops Attention (MoLA)",
+            "keys and values (KV) memory",
+            "loop residual",
+            "MoLT-R",
+            "loop KV",
+            "MoLT-KV",
+            "loop forcing",
+            "parallel training",
+            "single-traversal Mixture-of-Loops (MoL) decoding",
+            "U-shaped MoLT (U-MoLT)",
+            "memory construction",
+            "prediction readout",
+            "decoder traversals",
+            "OLMo3",
+            "dense models",
+            "Mixture-of-Experts (MoE)",
+            "validation cross-entropy token efficiency",
+            "perplexity",
+            "continued pretraining",
+            "Qwen3.5-0.8B-Base",
+            "inference latency",
+            "MoL-Hybrid-2"
+          ],
+          "githubRepo": "https://github.com/hustvl/MoLT",
+          "githubStars": 131,
+          "projectPage": "https://github.com/hustvl/MoLT"
+        },
+        "title": "Mixture-of-Loops Transformer",
+        "numComments": 2,
+        "organization": {
+          "name": "ByteDance-Seed",
+          "fullname": "ByteDance Seed"
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "paper_id": "2611.34232",
+      "upvotes": 116,
+      "numComments": 4,
+      "submittedOnDailyAt": "2026-11-27T00:00:00+00:00",
+      "github_stars": 114,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.34232",
+          "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+          "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
+          "upvotes": 116,
+          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-27T00:00:00.000Z",
+          "ai_summary": "A live cross-platform benchmark evaluates computer-using agents on long-horizon workflows across Windows, Ubuntu, macOS, iOS, Android, and Web, showing that current agents remain far from platform-robust computer use and trail humans on iOS and macOS.",
+          "ai_keywords": [
+            "computer-using agents",
+            "generalist agent",
+            "long-horizon workflows",
+            "cross-platform benchmark",
+            "execution environment",
+            "platform-specific adapters",
+            "trajectory logging",
+            "executable final-state evaluators",
+            "service-backed applications",
+            "persistent state",
+            "frontier models",
+            "platform-robust",
+            "state tracking",
+            "durable final-state changes"
+          ],
+          "githubRepo": "https://github.com/OS-Copilot/OS-Omni",
+          "githubStars": 114,
+          "projectPage": "https://os-copilot.github.io/OS-Omni-Home/"
+        },
+        "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+        "numComments": 4,
+        "organization": {
+          "name": "touchstone-ai",
+          "fullname": "Touchstone AI"
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "paper_id": "2611.34929",
+      "upvotes": 22,
+      "numComments": 4,
+      "submittedOnDailyAt": "2026-11-26T00:00:00+00:00",
+      "github_stars": 100,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.34929",
+          "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+          "summary": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compressed representations and VAE-based reconstruction introduce a mismatch with the high-frequency precision required for matting. We present PixelMatte, a framework that adapts pretrained pixel-space diffusion transformers for high-fidelity image matting. We show that strong image-conditioned matting capabilities can be acquired even from a pure text-to-image model without paired image-to-image pretraining. Our approach reuses the backbone's native patch embedding to jointly process the input image, trimap, and noisy alpha matte as spatially aligned tokens, enabling direct pixel-space prediction without additional condition encoders or adapters. With pixel-accurate synthetic supervision and real-image fine-tuning, PixelMatte predicts alpha mattes in a single forward pass. Two lightweight calibration modules, LayerShift and High-Pass Refiner, further improve regional opacity accuracy and boundary fidelity. Experiments across four benchmarks and two distinct pixel diffusion backbones demonstrate substantial improvements over existing methods, reducing SAD and gradient errors by 24-44% relative to RenderMatte on P3M-500-NP and AM-2K, while achieving competitive performance on AIM-500 and RenderMatte-2K. These results demonstrate the effectiveness of pixel-space generative priors for precision-sensitive image matting. Project page: https://white-yc.github.io/pixelmatte/.",
+          "upvotes": 22,
+          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+          "githubRepo": "https://github.com/White-YC/pixelmatte",
+          "githubStars": 100,
+          "projectPage": "https://white-yc.github.io/pixelmatte/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/65f9810533f524e4044b123f/GM8c1hm9j9jCfrVmrQazV.mp4"
+          ]
+        },
+        "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+        "numComments": 4
+      }
+    }
+  ]
+}

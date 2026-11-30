@@ -1,0 +1,246 @@
+{
+  "issue_id": "2026-W48",
+  "count": 9,
+  "items": [
+    {
+      "rank": 1,
+      "paper_id": "2611.34907",
+      "model_id": null,
+      "linked_models": [],
+      "spaces": [],
+      "datasets": [],
+      "weights_license": null,
+      "gated": false,
+      "safetensors": null,
+      "base_model_tags": [],
+      "github_license": {
+        "status": "ok",
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "html_url": "https://github.com/NVlabs/LongLive/blob/main/LICENSE"
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://github.com/NVlabs/LongLive/blob/main/LICENSE",
+        "https://github.com/NVlabs/LongLive"
+      ]
+    },
+    {
+      "rank": 2,
+      "paper_id": "2611.34147",
+      "model_id": null,
+      "linked_models": [],
+      "spaces": [],
+      "datasets": [],
+      "weights_license": null,
+      "gated": false,
+      "safetensors": null,
+      "base_model_tags": [],
+      "github_license": {
+        "status": "ok",
+        "spdx_id": "NOASSERTION",
+        "name": "Other",
+        "html_url": "https://github.com/NVIDIA-NeMo/labs-OO-Agents/blob/main/LICENSE"
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://github.com/NVIDIA-NeMo/labs-OO-Agents/blob/main/LICENSE",
+        "https://github.com/nvidia-nemo/labs-OO-Agents"
+      ]
+    },
+    {
+      "rank": 3,
+      "paper_id": "2611.30013",
+      "model_id": null,
+      "linked_models": [],
+      "spaces": [],
+      "datasets": [],
+      "weights_license": null,
+      "gated": false,
+      "safetensors": null,
+      "base_model_tags": [],
+      "github_license": {
+        "status": "ok",
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "html_url": "https://github.com/OpenDCAI/GameFactory-3A/blob/main/LICENSE"
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://github.com/OpenDCAI/GameFactory-3A/blob/main/LICENSE",
+        "https://github.com/OpenDCAI/GameFactory-3A"
+      ]
+    },
+    {
+      "rank": 4,
+      "paper_id": "2611.31198",
+      "model_id": null,
+      "linked_models": [],
+      "spaces": [],
+      "datasets": [],
+      "weights_license": null,
+      "gated": false,
+      "safetensors": null,
+      "base_model_tags": [],
+      "github_license": {
+        "status": "ok",
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "html_url": "https://github.com/uclanlp/OpenVLHarness/blob/main/LICENSE"
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://github.com/uclanlp/OpenVLHarness/blob/main/LICENSE",
+        "https://github.com/uclanlp/OpenVLHarness"
+      ]
+    },
+    {
+      "rank": 5,
+      "paper_id": "2611.24636",
+      "model_id": null,
+      "linked_models": [],
+      "spaces": [],
+      "datasets": [],
+      "weights_license": null,
+      "gated": false,
+      "safetensors": null,
+      "base_model_tags": [],
+      "github_license": {
+        "status": "none",
+        "spdx_id": null,
+        "name": null,
+        "html_url": null
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://github.com/DiffuSpace/Clover-35B-A3B-Preview"
+      ]
+    },
+    {
+      "rank": 6,
+      "paper_id": "2611.25773",
+      "model_id": "Chechen123/Duopra",
+      "linked_models": [
+        {
+          "id": "Chechen123/Duopra",
+          "gated": "auto"
+        }
+      ],
+      "spaces": [],
+      "datasets": [],
+      "weights_license": {
+        "license": "mit",
+        "license_name": null,
+        "license_link": null
+      },
+      "gated": true,
+      "safetensors": {
+        "total": 9371820434,
+        "parameters": {
+          "F32": 6949812736,
+          "BF16": 2422007698
+        }
+      },
+      "base_model_tags": [
+        "base_model:inclusionAI/Realtime-Venus",
+        "base_model:finetune:inclusionAI/Realtime-Venus"
+      ],
+      "github_license": {
+        "status": "none",
+        "spdx_id": null,
+        "name": null,
+        "html_url": null
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://huggingface.co/Chechen123/Duopra"
+      ]
+    },
+    {
+      "rank": 7,
+      "paper_id": "2611.34923",
+      "model_id": null,
+      "linked_models": [],
+      "spaces": [],
+      "datasets": [],
+      "weights_license": null,
+      "gated": false,
+      "safetensors": null,
+      "base_model_tags": [],
+      "github_license": {
+        "status": "none",
+        "spdx_id": null,
+        "name": null,
+        "html_url": null
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://github.com/hustvl/MoLT"
+      ]
+    },
+    {
+      "rank": 8,
+      "paper_id": "2611.34232",
+      "model_id": null,
+      "linked_models": [],
+      "spaces": [
+        "VIDraft/AI-Model-Market"
+      ],
+      "datasets": [],
+      "weights_license": null,
+      "gated": false,
+      "safetensors": null,
+      "base_model_tags": [],
+      "github_license": {
+        "status": "ok",
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "html_url": "https://github.com/OS-Copilot/OS-Omni/blob/main/LICENSE"
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://huggingface.co/spaces/VIDraft/AI-Model-Market",
+        "https://github.com/OS-Copilot/OS-Omni/blob/main/LICENSE"
+      ]
+    },
+    {
+      "rank": 9,
+      "paper_id": "2611.34929",
+      "model_id": "WhiteYC/PixelMatte",
+      "linked_models": [
+        {
+          "id": "WhiteYC/PixelMatte",
+          "gated": false
+        }
+      ],
+      "spaces": [
+        "WhiteYC/PixelMatte",
+        "Rbeachg93/pixelmatte-repro-demo"
+      ],
+      "datasets": [],
+      "weights_license": {
+        "license": "apache-2.0",
+        "license_name": null,
+        "license_link": null
+      },
+      "gated": false,
+      "safetensors": null,
+      "base_model_tags": [
+        "base_model:HiDream-ai/HiDream-O1-Image",
+        "base_model:finetune:HiDream-ai/HiDream-O1-Image"
+      ],
+      "github_license": {
+        "status": "ok",
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "html_url": "https://github.com/White-YC/pixelmatte/blob/main/LICENSE"
+      },
+      "paper_fetch_ok": true,
+      "evidence": [
+        "https://huggingface.co/WhiteYC/PixelMatte",
+        "https://huggingface.co/spaces/WhiteYC/PixelMatte",
+        "https://github.com/White-YC/pixelmatte/blob/main/LICENSE"
+      ]
+    }
+  ]
+}

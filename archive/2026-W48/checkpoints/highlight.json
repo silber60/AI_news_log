@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "issue_id": "2026-W48",
+  "stage": "highlight",
+  "data": [
+    {
+      "rank": 9,
+      "tag": "데모",
+      "why_ko": "이미지와 trimap을 넣으면 머리카락 같은 경계까지 alpha matte로 뽑아 줘요.",
+      "how_ko": "데모에 머리카락이 많은 인물 사진과 trimap을 넣고 경계가 어떻게 나오는지 보면 돼요.",
+      "demo_url": "https://huggingface.co/spaces/WhiteYC/PixelMatte"
+    },
+    {
+      "rank": 8,
+      "tag": "데모",
+      "why_ko": "컴퓨터 조작 에이전트가 6개 운영체제와 Web에서 긴 작업을 끝내는지 볼 수 있어요.",
+      "how_ko": "데모에서 운영체제별 긴 작업 예시를 열어 에이전트가 어디서 멈추는지 살펴보면 돼요.",
+      "demo_url": "https://huggingface.co/spaces/VIDraft/AI-Model-Market"
+    }
+  ]
+}
