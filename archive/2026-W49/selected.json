@@ -1,0 +1,391 @@
+{
+  "issue_id": "2026-W49",
+  "count": 10,
+  "items": [
+    {
+      "rank": 1,
+      "paper_id": "2612.04209",
+      "upvotes": 17,
+      "numComments": 7,
+      "submittedOnDailyAt": "2026-12-03T00:00:00+00:00",
+      "github_stars": 93869,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.04209",
+          "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+          "summary": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates page geometry for rectification and orders elements by jointly modeling successor and precedence relations. The recognition data are rebuilt around rare characters, ethnic-minority scripts, complex tables and formulas through decontaminated mining, consensus labeling, targeted synthesis and error-driven iteration. PaddleOCR-VL-1.8 scores 97.44 on OmniDocBench v1.6, 94.67 on Real5-OmniDocBench, 91.02 on the 17-language MDPBench and 91.18 on Wild-OmniDocBench, the highest among the specialized OCR models and general-purpose multimodal models we evaluate. It also ranks first on in-house tests of tables, ancient books, rare characters, text lines and text detection, reaches 0.868 (1-CER) on CMLOCRBench, eight Chinese ethnic-minority languages (strongest baseline 0.703), and parses 4.34 pages per second on a single A100 GPU, the fastest among the systems we time.",
+          "upvotes": 17,
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+          "githubRepo": "https://github.com/PaddlePaddle/PaddleOCR",
+          "githubStars": 93869,
+          "projectPage": "https://www.paddleocr.com"
+        },
+        "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+        "numComments": 7,
+        "organization": {
+          "name": "PaddlePaddle",
+          "fullname": "PaddlePaddle"
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "paper_id": "2612.00985",
+      "upvotes": 5,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-02T00:00:00+00:00",
+      "github_stars": 5920,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.00985",
+          "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+          "summary": "Graphical user interface (GUI) agents operating on real mobile devices require accurate visual grounding under tight compute and resolution budgets. Standard vision-language models (VLMs) formulate click localization as autoregressive coordinate token generation, incurring multi-step decoding latency and exhibiting systematic errors on unlabeled mobile icons and wide interactive rows. We present Manina-4B-HD-1.0, a 4-billion-parameter single-pass GUI grounding model built on Qwen/Qwen3.5-4B. Operating within a strict cap of 1,280 visual tokens per screen in a single forward pass - without multi-turn zoom-in cropping or test-time ensembles - Manina-4B-HD-1.0 achieves 96.81% (485/501) on ScreenSpot-v2 mobile and 94.18% (1,198/1,272) (support_kl) / 94.34% (1,200/1,272) (support_kl_iou) across the full ScreenSpot-v2 benchmark, cutting mobile icon localization errors by 36.4% relative to the Qwen/Qwen3.5-4B base model at the identical visual token budget and outperforming 8B-scale baselines such as UI-Venus-1.5-8B (96.6%). In downstream end-to-end evaluation across all 133 native iOS tasks of iOSWorld under strict Vision-Only observation (zero XML accessibility trees), pairing Manina-4B-HD-1.0 with gpt-4o-2024-11-20 reaches 26.3% full-task pass rate (65.5% rubric criterion satisfaction), matching Claude Opus 4.6 (26.3%) and surpassing GPT-5.4 (20.3%). Open research weights and reproducible evaluation code are available at https://huggingface.co/manina-ai/Manina-4B-HD-1.0 .",
+          "upvotes": 5,
+          "publishedAt": "2026-12-01T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+          "githubRepo": "https://github.com/onehumanbeing/esp32-iphone-agent",
+          "githubStars": 5920,
+          "projectPage": "https://manina.ai?ref=hf",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/69326894b03d5b3e9d269951/mAoQZTnQTGDxoHa2saOw4.gif",
+            "https://cdn-uploads.huggingface.co/production/uploads/69326894b03d5b3e9d269951/y2bXqPiepdLocr52DcvAa.mp4"
+          ]
+        },
+        "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+        "numComments": 2,
+        "organization": {
+          "name": "manina-ai",
+          "fullname": "Manina AI"
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "paper_id": "2612.02442",
+      "upvotes": 185,
+      "numComments": 4,
+      "submittedOnDailyAt": "2026-12-02T00:00:00+00:00",
+      "github_stars": 3195,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.02442",
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+          "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+          "upvotes": 185,
+          "publishedAt": "2026-12-01T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+          "ai_summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
+          "ai_keywords": [
+            "agent harnesses",
+            "frontier models",
+            "threshold compaction",
+            "first-party harness",
+            "model families",
+            "lower-tier models",
+            "bash-only harness"
+          ],
+          "githubRepo": "https://github.com/microsoft/FreeHand",
+          "githubStars": 3195,
+          "projectPage": "https://microsoft.github.io/FreeHand/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/62d18eb81e36881a57f29bf4/z6vSw_bPopv0WX5rjQ7th.mp4"
+          ]
+        },
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "numComments": 4,
+        "organization": {
+          "name": "MicrosoftResearch",
+          "fullname": "Microsoft Research"
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "paper_id": "2612.01413",
+      "upvotes": 59,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-03T00:00:00+00:00",
+      "github_stars": 1619,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.01413",
+          "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+          "summary": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We construct multiple complex game-production cases that cover a wide range of assets and refinement tests, and evaluate LLM-based agents and state-of-the-art generative models at each stage. Our results show that current systems remain far from reliably producing complete games: reference consistency remains generally weak, while white-box quality varies substantially across models. Moreover, high-quality standalone assets do not guarantee successful integration into a playable game. We hope 3AGameFactory-GameBench provides a foundation for diagnosing bottlenecks and guiding future research on full-cycle game generation.",
+          "upvotes": 59,
+          "publishedAt": "2026-12-01T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+          "ai_summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
+          "ai_keywords": [
+            "large language models",
+            "multimodal generative models",
+            "LLM-based agents"
+          ],
+          "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
+          "githubStars": 1619,
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/6671214c92412fd4640714eb/8fWO8oofWfmcPpNINuCWd.mp4"
+          ]
+        },
+        "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+        "numComments": 2,
+        "organization": {
+          "name": "PekingUniversity",
+          "fullname": "Peking University"
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "paper_id": "2612.02332",
+      "upvotes": 5,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-04T00:00:00+00:00",
+      "github_stars": 891,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.02332",
+          "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+          "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.",
+          "upvotes": 5,
+          "publishedAt": "2026-12-01T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+          "githubRepo": "https://github.com/LumineResearch/Lumine2",
+          "githubStars": 891,
+          "projectPage": "https://www.lumine2-ai.org/"
+        },
+        "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+        "numComments": 2
+      }
+    },
+    {
+      "rank": 6,
+      "paper_id": "2611.36099",
+      "upvotes": 15,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-11-30T00:00:00+00:00",
+      "github_stars": 697,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.36099",
+          "title": "Reconsolidatable Streaming 3D Reconstruction",
+          "summary": "In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each frame in a single pass, which often causes errors to accumulate over time. Instead, we adopt a hierarchical strategy in which the lower layers inherit the streaming capability of LingBot-Map, while the upper layers can switch between a streaming mode and a reconsolidation mode. The two modes share identical weights and differ only in the use of causal versus bidirectional attention. As a result, reconsolidation can be triggered at any time step, upon which the upper layers jointly re-process all selected keyframes and update the KV cache with the refined results, ensuring that subsequent streaming steps always benefit from the most up-to-date context. This capability, termed Geometric Context Reconsolidation (GCR), makes drift correction a native part of the model design, obviating the need for offline refinement. Alongside GCR, we also strengthen the base model of LingBot-Map 2.0, which outperforms existing streaming reconstruction counterparts across nine settings on seven datasets. Notably, our proposed feed-forward reconsolidation alone, without iterative optimization or an external back-end, suffices to lift LingBot-Map 2.0 above loop-closure-equipped streaming methods and offline models on most benchmarks.",
+          "upvotes": 15,
+          "publishedAt": "2026-11-26T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-11-30T00:00:00.000Z",
+          "ai_summary": "A streaming reconstruction model can correct accumulated drift by periodically reprocessing selected keyframes with bidirectional attention and updating its KV cache, avoiding offline refinement.",
+          "ai_keywords": [
+            "reconsolidation mechanism",
+            "streaming reconstruction",
+            "hierarchical strategy",
+            "streaming mode",
+            "reconsolidation mode",
+            "causal attention",
+            "bidirectional attention",
+            "KV cache",
+            "keyframes",
+            "Geometric Context Reconsolidation (GCR)",
+            "drift correction",
+            "offline refinement",
+            "feed-forward reconsolidation",
+            "iterative optimization",
+            "external back-end",
+            "loop-closure-equipped streaming methods",
+            "offline models"
+          ],
+          "githubRepo": "https://github.com/Robbyant/lingbot-map-v2",
+          "githubStars": 697,
+          "projectPage": "https://technology.robbyant.com/lingbot-map-v2",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/685631e960baba83d051fe31/jCD-i7TPpTKh05_XjJy0G.mp4",
+            "https://cdn-uploads.huggingface.co/production/uploads/685631e960baba83d051fe31/iDU1ugliayl9qAAEUXLOg.png"
+          ]
+        },
+        "title": "Reconsolidatable Streaming 3D Reconstruction",
+        "numComments": 2,
+        "organization": {
+          "name": "robbyant",
+          "fullname": "Robbyant"
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "paper_id": "2612.06090",
+      "upvotes": 6,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-04T00:00:00+00:00",
+      "github_stars": 584,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.06090",
+          "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+          "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control. Conditioned on historical frames, the backbone generates structured text reasoning over completed steps, scene state, and immediate subtasks, while modeling future images and actions in both forward and inverse orders to internalize physical dynamics and goal-directed planning. Trained on roughly 18,000 hours of robot demonstrations and three million multimodal question-answer pairs, a single checkpoint executes completely new manipulation tasks zero-shot on its pre-training robots, ARX-ACONE and ARX-LIFT2, across mostly unseen objects and randomized placements without task-specific post-training, and uses visual history to recover from failed grasps. It also adapts via fine-tuning to dexterous embodiments and video demonstrations, and performs well on X2Real, RoboDojo, and WET-OP Bench. We open-source the pretrained model and code.",
+          "upvotes": 6,
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+          "githubRepo": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+          "githubStars": 584,
+          "projectPage": "https://sage-physicalai.github.io/sagevla-a2",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/64a51923978242bb77ded920/N3HkuGv_wCxkPUqd2rR5L.mp4"
+          ]
+        },
+        "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+        "numComments": 2,
+        "organization": {
+          "name": "InternRobotics",
+          "fullname": "Sage Physical AI"
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "paper_id": "2611.37932",
+      "upvotes": 51,
+      "numComments": 3,
+      "submittedOnDailyAt": "2026-12-01T00:00:00+00:00",
+      "github_stars": 414,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.37932",
+          "title": "Mundo: Towards Customizable World Models",
+          "summary": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present Mundo, a customizable world model that represents objects and their physical properties in an editable, executable scene program. Given context views of a scene, a vision-language agent recovers the object layout and refines it through automatic visual verification and numerical fitting. The program separates spatial layout and physical properties from appearance, allowing a coarse geometric proxy to support interaction while the images retain scene detail. Executing the program computes motion and contact under specified actions, forces, and physical settings. The resulting states are rendered as proxy frames that guide a video model, with the context views providing appearance references. Mundo supports spatial exploration and controllable physical simulation, while outperforming existing methods in 3D proxy reconstruction and camera-controlled video generation.",
+          "upvotes": 51,
+          "publishedAt": "2026-11-27T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
+          "ai_summary": "Mundo is a customizable world model that uses editable scene programs to separate object layout and physical properties from appearance, enabling controllable physical simulation and video generation that improves 3D proxy reconstruction and camera-controlled video generation.",
+          "ai_keywords": [
+            "world models",
+            "video models",
+            "appearance and motion priors",
+            "executable scene program",
+            "editable scene program",
+            "vision-language agent",
+            "automatic visual verification",
+            "numerical fitting",
+            "spatial layout",
+            "physical properties",
+            "coarse geometric proxy",
+            "proxy frames",
+            "motion and contact",
+            "controllable physical simulation",
+            "3D proxy reconstruction",
+            "camera-controlled video generation",
+            "appearance references"
+          ],
+          "githubRepo": "https://github.com/Luo-Yihang/Mundo",
+          "githubStars": 414,
+          "projectPage": "https://mundo-world-model.github.io/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/6481523b3fb124fc9850afed/2dfvyrfqQ6C7IR2tfOrPj.mp4"
+          ]
+        },
+        "title": "Mundo: Towards Customizable World Models",
+        "numComments": 3,
+        "organization": {
+          "name": "mmlab-ntu",
+          "fullname": "MMLab@NTU"
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "paper_id": "2611.41771",
+      "upvotes": 0,
+      "numComments": 1,
+      "submittedOnDailyAt": "2026-12-01T00:00:00+00:00",
+      "github_stars": 326,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.41771",
+          "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+          "summary": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it to reduce collection time. Typically, such a model would also have to predict the environment that the robot walks on and the resulting perceptive inputs for the policy. However, the terrain is generated before training and is therefore already known in simulation. We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from differentiable queries of the terrain geometry. New terrain or perception changes the query rather than what the world model learns. Policies are trained on 3D terrains that require contact-rich locomotion for climbing, and we demonstrate using 3D perception to pass under overhangs. A world model that predicts the contact force on every body of the robot also makes rewards on contact forces available in imagination, and cutting the gradient at terrain edges reduces falls. Compared to training in simulation with proximal policy optimization (PPO), TGI policies match or exceed its success rate, with more falls for the humanoid. Training for the same number of iterations takes 6.1x less time for humanoid locomotion on 2.5D terrain and 4.9x less time for contact-rich quadruped locomotion, for which PPO uses default settings.",
+          "upvotes": 0,
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
+          "ai_summary": "Terrain-grounded imagination enables faster reinforcement learning for legged locomotion by learning only robot responses to pre-generated terrain and computing rewards, terminations, and perception from differentiable terrain queries.",
+          "ai_keywords": [
+            "model-free reinforcement learning",
+            "world model",
+            "differentiable transition function",
+            "model-based reinforcement learning",
+            "terrain-grounded imagination",
+            "TGI",
+            "differentiable queries",
+            "terrain geometry",
+            "3D perception",
+            "contact force",
+            "proximal policy optimization",
+            "PPO",
+            "humanoid locomotion",
+            "contact-rich quadruped locomotion",
+            "2.5D terrain",
+            "policy",
+            "state transitions",
+            "gradient cutting",
+            "perceptive legged locomotion"
+          ],
+          "githubRepo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
+          "githubStars": 326,
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/68c93482da0e62cc8324d0c0/mkJGKcSxVEKOEDXyPZE0h.mp4"
+          ]
+        },
+        "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+        "numComments": 1
+      }
+    },
+    {
+      "rank": 10,
+      "paper_id": "2611.38151",
+      "upvotes": 58,
+      "numComments": 3,
+      "submittedOnDailyAt": "2026-12-02T00:00:00+00:00",
+      "github_stars": 320,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2611.38151",
+          "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+          "summary": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex visual task is hard to verify. To make it verifiable for self-improvement, we ask what to verify and how. We observe that the generator treats the proxy as a hard 4D constraint and the prompt as a soft appearance prior: program-level 4D errors pass irreversibly into the video, yet stay invisible to VLM judges on 2D frames. We therefore verify at the program level: VideoRSI executes each program and maintains a unified 4D state of objects and camera, on which all spatiotemporal constraints are checked. As a non-compensatory filter, the verifier drives self-improvement at two levels: rejection-sampling fine-tuning on verified self-generated trajectories updates the weights, and verifier-gated harness evolution refines the workflow. The resulting Qwen3.8-27B director yields much better videos with equally rich scenes, approaching frontier closed-source models (GPT-6.1). Project page: https://steller-chen.github.io/VideoRSI/",
+          "upvotes": 58,
+          "publishedAt": "2026-11-27T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+          "ai_summary": "Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation.",
+          "ai_keywords": [
+            "code-to-video generation",
+            "LLM director",
+            "3D scene program",
+            "video model",
+            "VLM judges",
+            "program-level 4D errors",
+            "unified 4D state",
+            "spatiotemporal constraints",
+            "non-compensatory filter",
+            "rejection-sampling fine-tuning",
+            "self-generated trajectories",
+            "verifier-gated harness evolution"
+          ],
+          "githubRepo": "https://github.com/Steller-Chen/VideoRSI-code",
+          "githubStars": 320,
+          "projectPage": "https://steller-chen.github.io/VideoRSI/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/649820f7898757f7d150face/LMDTILs2Ui57LEsGvQWgZ.mp4"
+          ]
+        },
+        "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+        "numComments": 3
+      }
+    }
+  ]
+}
