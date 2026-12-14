@@ -1,0 +1,362 @@
+{
+  "issue_id": "2026-W50",
+  "count": 10,
+  "items": [
+    {
+      "rank": 1,
+      "paper_id": "2612.13730",
+      "upvotes": 19,
+      "numComments": 5,
+      "submittedOnDailyAt": "2026-12-11T00:00:00+00:00",
+      "github_stars": 19775,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.13730",
+          "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+          "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading with co-compute, turning the host CPU into an active participant in MoE execution. KT-FT combines a layout-aware memory engine with skew-tolerant scheduling to eliminate repacking overheads, sustain efficient CPU execution, and avoid out-of-memory failures at long context lengths. To further improve utility under tight GPU memory budgets, KT-FT introduces LoRA Experts, which use residual VRAM to accelerate convergence and improve final model quality. Across frontier MoE models, KT-FT delivers 4.0 to 16.1 times the fine-tuning throughput of prior offloading systems and scales to 128K-token contexts without OOMs. It also enables the fine-tuning of the 671B-parameter DeepSeek model with a 2K-token context in BF16 precision using merely 10 GB of GPU VRAM alongside the host CPU. As a drop-in backend for existing fine-tuning stacks, KT-FT has already seen adoption in open-source communities, small- and medium-sized enterprises, and foundation-model teams, making privacy-preserving adaptation of trillion-parameter MoE models practical and cost-effective.",
+          "upvotes": 19,
+          "publishedAt": "2026-08-11T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+          "githubRepo": "https://github.com/kvcache-ai/ktransformers",
+          "githubStars": 19775,
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/6634fa602c42a49c8e6caac4/xaL-Rqm2dewj1--K9rr1X.gif"
+          ]
+        },
+        "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+        "numComments": 5,
+        "organization": {
+          "name": "KVCache-ai",
+          "fullname": "KVCache.ai"
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "paper_id": "2612.15631",
+      "upvotes": 72,
+      "numComments": 5,
+      "submittedOnDailyAt": "2026-12-11T00:00:00+00:00",
+      "github_stars": 3142,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.15631",
+          "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+          "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+          "upvotes": 72,
+          "publishedAt": "2026-12-09T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+          "githubRepo": "https://github.com/QwenLM/Qwen-SVG",
+          "githubStars": 3142,
+          "projectPage": "https://qwen.ai/blog?id=qwen-svg&show-html=home",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/661cfae9a853782abad2a495/o_4NtY-m1MvAH_ugvdffl.mp4"
+          ]
+        },
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "numComments": 5,
+        "organization": {
+          "name": "Qwen",
+          "fullname": "Qwen"
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "paper_id": "2612.15097",
+      "upvotes": 63,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-10T00:00:00+00:00",
+      "github_stars": 1954,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.15097",
+          "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+          "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
+          "upvotes": 63,
+          "publishedAt": "2026-12-09T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-10T00:00:00.000Z",
+          "githubRepo": "https://github.com/Tencent/WeMM-Embedding",
+          "githubStars": 1954
+        },
+        "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+        "numComments": 2,
+        "organization": {
+          "name": "tencent",
+          "fullname": "Tencent"
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "paper_id": "2612.03822",
+      "upvotes": 28,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-07T00:00:00+00:00",
+      "github_stars": 1869,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.03822",
+          "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+          "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executable and learnable, we cast it as an inverse problem: given a text description and, optionally, frames sampled from a reference video, recover an effect tree, a closed-vocabulary program that a deterministic executor compiles into a native effect in Unreal Engine, Unity, or Godot. Because the tree is a supervised target, a render-in-the-loop data engine can recombine a small set of tutorial effects into a large corpus of paired trees, videos, and descriptions, on which we fine-tune an open LLM to write trees under a grammar constraint. We further introduce VFX-Bench, a benchmark that judges only the rendered video against per-prompt checklists, so that tree-writing models, coding agents, and retrieval are compared on the same footing. Every output of our model compiled and rendered in UE, and fine-tuning recovers several times more of the elements in held-out effects than the untuned backbone. Frontier agents that write effect trees match their own native agents or even exceed them, in about a quarter of the model time, and deliver every prompt, while our small model still trails such agents by a wide margin.",
+          "upvotes": 28,
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
+          "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
+          "githubStars": 1869,
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/6671214c92412fd4640714eb/xfhJLizIovmgT_n0wDqta.mp4"
+          ]
+        },
+        "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+        "numComments": 2,
+        "organization": {
+          "name": "PekingUniversity",
+          "fullname": "Peking University"
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "paper_id": "2612.05429",
+      "upvotes": 205,
+      "numComments": 3,
+      "submittedOnDailyAt": "2026-12-08T00:00:00+00:00",
+      "github_stars": 1663,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.05429",
+          "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+          "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+          "upvotes": 205,
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+          "ai_summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.",
+          "ai_keywords": [
+            "mixture-of-experts backbone",
+            "streaming video model",
+            "character interaction",
+            "video editing",
+            "code-driven gaming",
+            "Vidu S3-Avatar",
+            "Vidu S3-Editing",
+            "Vidu S3-Game",
+            "style transfer",
+            "background replacement",
+            "subject replacement",
+            "local editing",
+            "visual effects",
+            "synchronized left- and right-eye views",
+            "spatial interaction"
+          ],
+          "githubRepo": "https://github.com/shengshu-ai/Vidu-S3",
+          "githubStars": 1663,
+          "projectPage": "https://github.com/shengshu-ai/Vidu-S3",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/66c0a08bac74db25de8427ec/6wRxRUBmnAdyxAcCdRIYP.png"
+          ]
+        },
+        "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+        "numComments": 3,
+        "organization": {
+          "name": "Tsinghua",
+          "fullname": "Tsinghua University"
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "paper_id": "2612.11484",
+      "upvotes": 19,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-08T00:00:00+00:00",
+      "github_stars": 1311,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.11484",
+          "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+          "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a scale-out-then-scale-in strategy to scale the compute devoted to reinforcement learning (RL): we scale out across multiple clusters, collaborating with domain experts to train specialized models in parallel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher on-policy distillation (MOPD). Evaluations show that M4 advances the intelligence frontier of open-weight models, demonstrating competitive performance on long-horizon coding and agentic tasks. At the same time, it delivers high inference efficiency -- on the Ascend 950DT accelerator, M4 achieves higher throughput and lower latency than many smaller open-weight models running on GB300.",
+          "upvotes": 19,
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+          "githubRepo": "https://github.com/minimax-ai/minimax-m4",
+          "githubStars": 1311
+        },
+        "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+        "numComments": 2,
+        "organization": {
+          "name": "MiniMaxAI",
+          "fullname": "MiniMax"
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "paper_id": "2612.10354",
+      "upvotes": 26,
+      "numComments": 3,
+      "submittedOnDailyAt": "2026-12-08T00:00:00+00:00",
+      "github_stars": 1086,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.10354",
+          "title": "Nanolize Code with Agents",
+          "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
+          "upvotes": 26,
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+          "githubRepo": "https://github.com/NVlabs/nanolize",
+          "githubStars": 1086,
+          "projectPage": "https://nvlabs.github.io/nanolize/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/656db3f53dc1d277e5a64410/4RgfpQ9gTbcxYoxtdpMm2.mp4"
+          ]
+        },
+        "title": "Nanolize Code with Agents",
+        "numComments": 3,
+        "organization": {
+          "name": "nvidia",
+          "fullname": "NVIDIA"
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "paper_id": "2612.12517",
+      "upvotes": 49,
+      "numComments": 4,
+      "submittedOnDailyAt": "2026-12-09T00:00:00+00:00",
+      "github_stars": 827,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.12517",
+          "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+          "summary": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3, and speaks 4.4 s earlier than thinking first. The released 29B system scores 97.1% judged on the audio it actually speaks, above every OpenAI realtime model on the public leaderboard. We also describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons. Weights, code and evaluation scripts are released (Apache-2.0).",
+          "upvotes": 49,
+          "publishedAt": "2026-12-08T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-09T00:00:00.000Z",
+          "ai_summary": "A full-duplex audio-language model that reasons privately while speaking clause-by-clause improves spoken question answering accuracy and reduces retractions with minimal added latency.",
+          "ai_keywords": [
+            "full-duplex audio-language model",
+            "Sophon-Realtime v2",
+            "commitment policy",
+            "thinking while speaking",
+            "pacing",
+            "private reasoning",
+            "clause-by-clause speech",
+            "spoken answer accuracy",
+            "retractions",
+            "first sound delay",
+            "Big Bench Audio",
+            "VoiceBench BBH",
+            "MMSU",
+            "realtime model",
+            "27B model",
+            "29B system"
+          ],
+          "githubRepo": "https://github.com/adventists-ai/sophon-realtime",
+          "githubStars": 827,
+          "projectPage": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/63137086c093ff968e0aaf1a/LkHZHguj7F3m8mR4I5HRq.gif"
+          ]
+        },
+        "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+        "numComments": 4,
+        "organization": {
+          "name": "adventists-ai",
+          "fullname": "Adventists.ai"
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "paper_id": "2612.11880",
+      "upvotes": 31,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-09T00:00:00+00:00",
+      "github_stars": 507,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.11880",
+          "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+          "summary": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced by a coding agent or a game engine, to directly recorded videos, with a target first frame and a text prompt as input to guide the appearance. This design conveys the world state to the model through the reference video and thereby decouples its interaction-induced evolution from visual rendering: the upstream code or engine maintains the game logic and world state explicitly and precisely, whereas EdenLive renders reference video into detailed visual output. This separation enables the world state to be inspected, modified, and tested directly, and interaction can extend to any quantity exposed by the upstream program. To handle references for diverse rendering scenarios, we employ a vision encoder that maps them into a shared feature space despite their differences in geometric granularity and appearance, and condition the video generation model on these features, which mitigates leakage of the reference appearance into the generated video. To enable streaming generation, we distill the generator into a few-step chunk-wise autoregressive model and deploy it in a serving system that pipelines program simulation, reference encoding, and generation with a one-chunk lookahead, so that the system presents the generated video in real time and responds to user interaction. Experiments on short- and long-horizon generation show that EdenLive achieves good reference control and visual quality, while generating 720P videos in real time at over 24 FPS on a single GPU.",
+          "upvotes": 31,
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-09T00:00:00.000Z",
+          "githubRepo": "https://github.com/VAST-AI-Research/EdenLive",
+          "githubStars": 507,
+          "projectPage": "https://vast-eden.ai/?p=edenlive",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/6375d136dee28348a9c63cbf/U5-PDDX6S0zH7xjEBqWRP.mp4"
+          ]
+        },
+        "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+        "numComments": 2,
+        "organization": {
+          "name": "VAST-AI",
+          "fullname": "VAST-AI-Research"
+        }
+      }
+    },
+    {
+      "rank": 10,
+      "paper_id": "2612.13700",
+      "upvotes": 60,
+      "numComments": 2,
+      "submittedOnDailyAt": "2026-12-09T00:00:00+00:00",
+      "github_stars": 431,
+      "basis": "stars",
+      "entry": {
+        "paper": {
+          "id": "2612.13700",
+          "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+          "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
+          "upvotes": 60,
+          "publishedAt": "2026-12-08T00:00:00.000Z",
+          "submittedOnDailyAt": "2026-12-09T00:00:00.000Z",
+          "ai_summary": "WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming reinforcement learning to model user-garment interactions and is evaluated by a new benchmark.",
+          "ai_keywords": [
+            "streaming virtual try-on",
+            "garment rendering",
+            "user-garment interaction",
+            "training triplets",
+            "multi-task training",
+            "video virtual try-on",
+            "image try-on",
+            "general video editing",
+            "event-guided streaming reinforcement learning",
+            "forked rollouts",
+            "interaction events",
+            "future trajectories",
+            "WearAct-Bench",
+            "garment fidelity",
+            "long-term consistency",
+            "interaction correctness"
+          ],
+          "githubRepo": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+          "githubStars": 431,
+          "projectPage": "https://taobaotmall-algorithmproducts.github.io/wearact/",
+          "mediaUrls": [
+            "https://cdn-uploads.huggingface.co/production/uploads/69e5c11e8605616ee4dcd92e/GH4YgumS-Ii2R4BgByEXm.mp4"
+          ]
+        },
+        "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+        "numComments": 2,
+        "organization": {
+          "name": "alibabagroup",
+          "fullname": "alibaba"
+        }
+      }
+    }
+  ]
+}
